@@ -29,12 +29,10 @@
 | [app/](app/README.md) | 可视化、显示与训练反馈 |
 | [tests/](tests/README.md) | 实验方案、验收标准与结果 |
 | [reports/](reports/README.md) | 阶段报告、答辩资料和结项材料 |
-| [gallery/](gallery/README.md) | 项目实验图鉴，照片与文字说明 |
 
 ## 从这里开始
 - 查看 [项目计划](docs/roadmap.md) 和 [协作规范](CONTRIBUTING.md)。
 - 在 [项目日志](docs/journal.md) 中自由记录研究过程中的想法、收获、感受和对下一步的期待。
-- 在 [📸 项目实验图鉴](gallery/README.md) 中留下从材料制备到系统完成的真实照片与故事。
 - 每次代码测试保留独立版本或提交记录，不覆盖已验证的基础工程。
 - 在 GitHub 的 Issues 中记录待办、问题、分工和待验证事项。
 
