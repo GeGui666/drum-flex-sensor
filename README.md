@@ -32,7 +32,7 @@
 
 ## 从这里开始
 - 查看 [项目计划](docs/roadmap.md) 和 [协作规范](CONTRIBUTING.md)。
-- 每次实验新增一份 [实验记录模板](docs/templates/experiment-log.md) 的副本，并按日期与编号对应数据。
+- 在 [项目日志](docs/journal.md) 中自由记录研究过程中的想法、收获、感受和对下一步的期待。
 - 每次代码测试保留独立版本或提交记录，不覆盖已验证的基础工程。
 - 在 GitHub 的 Issues 中记录待办、问题、分工和待验证事项。
 
