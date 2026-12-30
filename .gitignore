@@ -1,0 +1,34 @@
+# Local IDE / build output
+.vscode/
+.idea/
+__pycache__/
+.venv/
+venv/
+*.pyc
+*.obj
+*.o
+*.elf
+*.axf
+*.map
+*.d
+*.dep
+*.sct
+*.lst
+*.crf
+*.uvguix.*
+Debug/
+Release/
+build/
+dist/
+# Private credentials or local-only data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+data/raw/local-only/
+*.log
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
